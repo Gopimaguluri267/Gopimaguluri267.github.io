@@ -293,3 +293,5 @@ mark { background: none; color: var(--ink); font-weight: 500; }
   .wrap { padding: 0 16px 56px; }
   .wrap h1 { font-size: 32px; }
 }
+
+.plinks .play { color: var(--accent); border-color: var(--accent); }

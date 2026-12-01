@@ -1,0 +1,6 @@
+# GitHub Pages (Jekyll) build settings.
+# Keep working notes out of the published site.
+exclude:
+  - TODO.md
+  - README.md
+  - git_update.sh
